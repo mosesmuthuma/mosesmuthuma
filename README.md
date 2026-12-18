@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:1D4ED8,100:7C3AED&height=230&section=header&text=MOSES%20MUTHUMA&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Building%20Ideas%20Into%20Digital%20Solutions&descAlignY=60&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:0EA5E9,100:14B8A6&height=230&section=header&text=MOSES%20MUTHUMA&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Building%20Ideas%20Into%20Digital%20Solutions&descAlignY=60&animation=fadeIn" width="100%" />
 
 <br/>
 
@@ -29,18 +29,18 @@ I'm an aspiring software engineer passionate about building practical digital so
 
 I enjoy transforming ideas into functional applications, solving technical problems and continuously improving my software development skills.
 
-- 🎓 Bachelor of Science in Computer Science.
-- 💻 Interested in Full-Stack Software Development.
-- 🚀 Building practical web applications.
+-  Bachelor of Science in Computer Science.
+-  Interested in Full-Stack Software Development.
+-  Building practical web applications.
 - 🤖 Exploring AI integration and modern APIs.
-- 🔍 Passionate about problem-solving and innovation.
+-  Passionate about problem-solving and innovation.
 - 🌍 Based in Kenya.
 
 **My philosophy:** Build consistently. Learn continuously. Innovate fearlessly.
 
 ---
 
-## ⚡ TECHNOLOGY ARSENAL
+##  TECHNOLOGY SET
 
 ### Frontend Development
 
@@ -68,7 +68,7 @@ I enjoy transforming ideas into functional applications, solving technical probl
 
 ---
 
-## 🚀 FEATURED PROJECTS
+##  FEATURED PROJECTS
 
 ### 01 | Travel Office Management System
 
@@ -102,7 +102,7 @@ My personal developer portfolio showcasing my background, technical skills and s
 
 ---
 
-## 💼 PROFESSIONAL EXPERIENCE
+##  PROFESSIONAL EXPERIENCE
 
 **Software Development Industrial Attaché**
 
@@ -137,7 +137,7 @@ Serenity Hi-Tech | Kikuyu, Kenya
 
 ---
 
-## 🌱 CURRENTLY EXPLORING
+##  CURRENTLY EXPLORING
 
 - Advanced Full-Stack Development.
 - Backend architecture and REST APIs.
@@ -163,13 +163,13 @@ Serenity Hi-Tech | Kikuyu, Kenya
 
 <div align="center">
 
-### ⚡ BUILD. LEARN. INNOVATE. REPEAT.
+###  BUILD. LEARN. INNOVATE. REPEAT.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:1D4ED8,100:020617&height=130&section=footer&animation=fadeIn" width="100%" />
 
 **Thanks for visiting my GitHub profile!**
 
-⭐ Feel free to explore my repositories.
+ Feel free to explore my repositories.
 
 </div>
 
